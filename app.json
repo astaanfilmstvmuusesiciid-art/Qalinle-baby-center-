@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Qalinle Baby Center",
+    "slug": "qalinle-baby-center",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "icon": "./icon-512.png",
+    "splash": {
+      "image": "./icon-512.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0E0D10"
+    },
+    "android": {
+      "package": "com.qalinle.babycenter",
+      "adaptiveIcon": {
+        "foregroundImage": "./icon-512.png",
+        "backgroundColor": "#0E0D10"
+      }
+    },
+    "plugins": [
+      "react-native-webview"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "897bdc44-421e-4ff9-ae60-f62ac77d2b28"
+      }
+    }
+  }
+}
